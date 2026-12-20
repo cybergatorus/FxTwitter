@@ -1,0 +1,8 @@
+name = "fxtwitter"
+account_id = "087b59669e149c737c31a6ec12431596"
+main = "./dist/worker.js"
+compatibility_date = "2026-04-11"
+send_metrics = false
+
+[build]
+command = "npm run build"
